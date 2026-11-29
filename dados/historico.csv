@@ -3723,3 +3723,14 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-11-29,Europa,volta,AMS,GRU,2027-06-01,3408,2,ITA
 2026-11-29,Europa,volta,FRA,GRU,2027-01-26,4120,1,"Lufthansa, ITA"
 2026-11-29,Flórida,volta,FLL,GIG,2027-01-12,4115,2,"Air Canada, LATAM"
+2026-11-29,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-05-31,856,0,Gol
+2026-11-29,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-06-01,342,2,Gol
+2026-11-29,Rio (SDU/GIG) maio/2027,ida,BSB,GIG,2027-05-27,465,2,Gol
+2026-11-29,Rio (SDU/GIG) maio/2027,volta,GIG,BSB,2027-05-31,315,2,Gol
+2026-11-29,Rio (SDU/GIG) maio/2027,volta,GIG,BSB,2027-06-01,315,1,Gol
+2026-11-29,Europa,ida,BSB,MXP,2027-06-29,4838,2,"Gol, Tap Air Portugal"
+2026-11-29,Europa,volta,AMS,BSB,2027-04-06,4005,2,"Iberia, LATAM"
+2026-11-29,Flórida,volta,MCO,BSB,2027-07-27,2596,2,"Avianca, Gol"
+2026-11-29,Belo Horizonte (CNF/PLU),ida,BSB,CNF,2027-09-05,232,1,Gol
+2026-11-29,Europa,ida,GIG,MXP,2027-05-18,4082,2,"Gol, Air Europa"
+2026-11-29,Europa,ida,GRU,CDG,2027-04-20,4427,1,ITA
