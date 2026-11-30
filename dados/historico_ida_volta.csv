@@ -1271,3 +1271,5 @@ data_consulta,grupo,origem,destino,data_ida,data_volta,estadia_dias,preco_brl,es
 2026-11-30,Europa,GRU,BCN,2027-03-10,2027-03-17,7,4888,1,ITA,1949
 2026-11-30,Europa,GIG,AMS,2027-05-05,2027-05-12,7,6896,1,Iberia,4643
 2026-11-30,Flórida,GRU,TPA,2027-06-02,2027-06-11,9,2736,1,United,1751
+2026-11-30,Europa,BSB,FCO,2027-04-07,2027-04-15,8,6376,2,"LATAM, Iberia",4816
+2026-11-30,Flórida,GRU,TPA,2027-08-25,2027-09-01,7,2736,1,United,1889
