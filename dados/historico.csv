@@ -4933,3 +4933,75 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-05,Flórida,ida,GIG,FLL,2027-05-24,4220,1,Avianca
 2026-12-05,Europa,ida,BSB,BCN,2027-03-15,4270,2,"LATAM, Tap Air Portugal"
 2026-12-05,Europa,volta,MAD,GIG,2027-03-15,2880,1,"Iberia, LATAM"
+2026-12-05,Rio (SDU/GIG) maio/2027,ida,BSB,SDU,2027-05-27,602,2,Gol
+2026-12-05,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-05-31,777,1,Gol
+2026-12-05,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-06-01,342,2,Gol
+2026-12-05,Rio (SDU/GIG) maio/2027,ida,BSB,GIG,2027-05-27,465,2,Gol
+2026-12-05,Rio (SDU/GIG) maio/2027,volta,GIG,BSB,2027-05-31,315,2,Gol
+2026-12-05,Rio (SDU/GIG) maio/2027,volta,GIG,BSB,2027-06-01,315,2,Gol
+2026-12-05,Europa,ida,GIG,AMS,2027-02-01,4351,2,"COPA, United"
+2026-12-05,Europa,volta,LIS,GRU,2027-10-11,3124,1,"Air Europa, LATAM"
+2026-12-05,Europa,volta,AMS,BSB,2027-03-01,4781,1,LATAM
+2026-12-05,Europa,ida,BSB,CDG,2027-09-13,5639,1,"Gol, Air France"
+2026-12-05,Buenos Aires,ida,GIG,EZE,2027-03-15,952,1,LATAM
+2026-12-05,Flórida,volta,MIA,GRU,2027-08-02,2957,1,LATAM
+2026-12-05,Flórida,ida,GIG,FLL,2027-06-07,4220,1,Avianca
+2026-12-05,Europa,volta,LIS,GRU,2027-04-26,2655,1,Royal Air Maroc
+2026-12-05,Europa,ida,GIG,LIS,2027-04-26,3434,1,Azul
+2026-12-05,Bariloche,volta,BRC,GRU,2027-04-12,3983,1,"Aerolineas Argentinas, LATAM"
+2026-12-05,Flórida,volta,MIA,GRU,2027-09-27,2168,1,Arajet
+2026-12-05,Flórida,ida,GRU,MCO,2027-01-18,3133,2,American
+2026-12-05,Europa,ida,GIG,FRA,2027-03-29,3581,2,United
+2026-12-05,Europa,volta,OPO,GIG,2027-08-30,3748,2,"SWISS, Lufthansa"
+2026-12-05,Belo Horizonte (CNF/PLU),volta,CNF,BSB,2027-03-13,193,0,LATAM
+2026-12-05,Europa,volta,LIS,BSB,2027-10-11,2873,2,Gol
+2026-12-05,Flórida,volta,TPA,GIG,2027-10-11,2441,1,American
+2026-12-05,Europa,volta,BCN,GRU,2027-01-18,3927,1,Tap Air Portugal
+2026-12-05,Europa,volta,FRA,GRU,2027-02-01,4218,1,United
+2026-12-05,Europa,ida,GRU,BCN,2027-09-13,3586,2,United
+2026-12-05,Europa,ida,GRU,LIS,2027-08-02,3906,1,"Gol, Tap Air Portugal"
+2026-12-05,Europa,ida,GRU,BCN,2027-08-16,4259,1,ITA
+2026-12-05,Europa,ida,BSB,OPO,2027-03-29,5061,2,"LATAM, Tap Air Portugal"
+2026-12-05,Flórida,volta,TPA,GIG,2027-06-21,2473,2,American
+2026-12-05,Flórida,ida,GRU,MCO,2027-02-15,2399,1,COPA
+2026-12-05,Europa,volta,CDG,GRU,2027-07-05,3915,2,ITA
+2026-12-05,Europa,volta,FRA,GIG,2027-08-02,6154,2,"Air Europa, Gol"
+2026-12-05,Flórida,volta,MIA,BSB,2027-07-19,2525,2,"Avianca, Gol"
+2026-12-05,Flórida,ida,GIG,TPA,2027-01-18,2462,2,American
+2026-12-05,Flórida,ida,BSB,FLL,2027-02-01,2049,2,"Gol, Delta"
+2026-12-05,Europa,ida,GRU,FCO,2027-06-07,3976,1,Tap Air Portugal
+2026-12-05,Europa,volta,CDG,BSB,2027-05-24,4637,2,"Lufthansa City Airlines, Lufthansa, LATAM"
+2026-12-05,Europa,ida,GIG,MAD,2027-02-01,4043,1,ITA
+2026-12-05,Europa,ida,GRU,OPO,2027-02-15,4217,1,"LATAM, Vueling"
+2026-12-05,Flórida,volta,TPA,BSB,2027-04-26,3788,2,"United, Gol"
+2026-12-05,Europa,ida,GRU,CDG,2027-08-02,4060,1,ITA
+2026-12-05,Europa,ida,GRU,CDG,2027-01-18,4631,2,ITA
+2026-12-05,Europa,volta,OPO,GIG,2027-10-25,4041,2,"Lufthansa, Lufthansa City Airlines, ITA"
+2026-12-05,Europa,volta,OPO,GRU,2027-02-01,3539,1,"Tap Air Portugal, LATAM"
+2026-12-05,Europa,volta,OPO,GRU,2027-04-12,2776,1,"Iberia, LATAM"
+2026-12-05,Belo Horizonte (CNF/PLU),ida,BSB,CNF,2027-07-03,359,1,Gol
+2026-12-05,Europa,ida,GIG,LIS,2027-10-11,5615,1,"Azul, Tap Air Portugal"
+2026-12-05,Europa,ida,GRU,MAD,2027-09-13,2988,2,United
+2026-12-05,Europa,ida,GRU,FRA,2027-06-21,3362,1,Tap Air Portugal
+2026-12-05,Flórida,ida,GIG,MCO,2027-04-12,1819,1,COPA
+2026-12-05,Europa,volta,AMS,GIG,2027-03-15,3638,2,United
+2026-12-05,Europa,ida,GRU,FCO,2027-02-01,3586,2,United
+2026-12-05,Europa,ida,GRU,AMS,2027-08-16,3674,2,ITA
+2026-12-05,Flórida,ida,BSB,MCO,2027-03-15,2608,2,"Gol, Avianca"
+2026-12-05,Europa,ida,GRU,LIS,2027-01-04,7054,1,"ITA, Tap Air Portugal"
+2026-12-05,Europa,volta,BCN,BSB,2027-09-27,4705,2,"Tap Air Portugal, LATAM"
+2026-12-05,Flórida,ida,GIG,MCO,2027-06-07,1819,1,COPA
+2026-12-05,Flórida,ida,GIG,MCO,2027-02-01,2138,1,COPA
+2026-12-05,Flórida,ida,GRU,TPA,2027-07-19,2137,2,United
+2026-12-05,Europa,ida,GRU,AMS,2027-07-05,3608,1,Tap Air Portugal
+2026-12-05,Flórida,ida,BSB,TPA,2027-01-18,4013,2,"Gol, American"
+2026-12-05,Bariloche,ida,GIG,BRC,2027-10-25,3167,1,JetSMART
+2026-12-05,Europa,volta,MXP,GRU,2027-03-29,3625,1,Tap Air Portugal
+2026-12-05,Europa,volta,CDG,BSB,2027-01-04,5495,2,"Lufthansa, LATAM"
+2026-12-05,Flórida,ida,GIG,MCO,2027-01-18,3413,1,COPA
+2026-12-05,Bariloche,volta,BRC,GIG,2027-10-25,4031,1,JetSMART
+2026-12-05,Europa,ida,GRU,MXP,2027-01-18,5537,1,Tap Air Portugal
+2026-12-05,Florianópolis,ida,BSB,FLN,2027-07-17,588,2,Gol
+2026-12-05,Flórida,volta,MIA,GIG,2027-07-19,4218,2,Avianca
+2026-12-05,Europa,ida,GRU,MXP,2027-04-12,3586,2,United
+2026-12-05,Europa,ida,GRU,AMS,2027-02-15,3608,1,Tap Air Portugal
