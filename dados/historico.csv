@@ -5966,3 +5966,9 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-16,Europa,ida,BSB,AMS,2027-02-26,4882,2,"Gol, Air Europa"
 2026-12-16,Europa,volta,MAD,GRU,2027-05-21,3413,1,KLM
 2026-12-16,Europa,ida,GRU,LHR,2027-03-26,3036,1,United
+2026-12-16,Europa,ida,GIG,LIS,2027-06-04,5688,1,"Gol, Azul"
+2026-12-16,Buenos Aires,volta,EZE,GIG,2027-03-12,1674,1,LATAM
+2026-12-16,Europa,volta,OPO,BSB,2027-09-10,4729,2,"Tap Air Portugal, SWISS, LATAM"
+2026-12-16,Europa,ida,GIG,MAD,2027-07-16,3959,1,Avianca
+2026-12-16,Europa,ida,GIG,FRA,2027-05-21,4179,1,"ITA, Lufthansa"
+2026-12-16,Europa,volta,OPO,GIG,2027-08-13,5120,2,"Lufthansa, LATAM"
