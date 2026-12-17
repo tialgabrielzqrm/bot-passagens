@@ -5978,3 +5978,4 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-17,Europa,volta,LIS,BSB,2027-05-08,2634,1,LATAM
 2026-12-17,Europa,volta,LIS,GRU,2027-10-09,3129,2,Gol
 2026-12-17,Europa,volta,CDG,GIG,2027-03-27,3414,2,"SWISS, Lufthansa"
+2026-12-17,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-06-01,368,2,Gol
