@@ -5972,3 +5972,4 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-16,Europa,ida,GIG,MAD,2027-07-16,3959,1,Avianca
 2026-12-16,Europa,ida,GIG,FRA,2027-05-21,4179,1,"ITA, Lufthansa"
 2026-12-16,Europa,volta,OPO,GIG,2027-08-13,5120,2,"Lufthansa, LATAM"
+2026-12-17,Europa,volta,MXP,GRU,2027-07-17,5347,1,Royal Air Maroc
