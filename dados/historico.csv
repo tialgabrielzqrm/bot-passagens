@@ -6003,3 +6003,4 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-18,Europa,volta,OPO,GRU,2027-08-29,3610,1,SWISS
 2026-12-18,Europa,volta,OPO,GIG,2027-06-06,3946,2,"Air France, Gol"
 2026-12-18,Europa,volta,BCN,BSB,2027-04-25,3581,2,"Iberia, LATAM"
+2026-12-18,Europa,volta,BCN,GIG,2027-07-18,5781,1,"Vueling, Iberia"
