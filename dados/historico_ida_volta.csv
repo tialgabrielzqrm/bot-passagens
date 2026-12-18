@@ -1962,3 +1962,4 @@ data_consulta,grupo,origem,destino,data_ida,data_volta,estadia_dias,preco_brl,es
 2026-12-16,Buenos Aires,GIG,EZE,2027-09-24,2027-10-02,8,2340,1,LATAM,1036
 2026-12-16,Europa,BSB,AMS,2027-02-26,2027-03-08,10,6967,2,"LATAM, Air Europa",4882
 2026-12-16,Europa,GRU,LHR,2027-03-26,2027-04-04,9,5380,1,Tap Air Portugal,3036
+2026-12-18,Flórida,GIG,FLL,2027-03-14,2027-03-21,7,7176,1,Delta,3684
