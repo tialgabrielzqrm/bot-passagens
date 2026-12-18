@@ -6004,3 +6004,17 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-18,Europa,volta,OPO,GIG,2027-06-06,3946,2,"Air France, Gol"
 2026-12-18,Europa,volta,BCN,BSB,2027-04-25,3581,2,"Iberia, LATAM"
 2026-12-18,Europa,volta,BCN,GIG,2027-07-18,5781,1,"Vueling, Iberia"
+2026-12-18,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-05-31,838,0,Gol
+2026-12-18,Europa,ida,GRU,LHR,2027-05-09,3609,1,Tap Air Portugal
+2026-12-18,Europa,volta,FCO,GRU,2027-06-20,4129,0,ITA
+2026-12-18,Bariloche,ida,GRU,BRC,2027-07-18,1644,1,Aerolineas Argentinas
+2026-12-18,Europa,ida,BSB,LHR,2027-01-17,6082,2,"LATAM, Lufthansa"
+2026-12-18,Buenos Aires,ida,GIG,EZE,2027-02-28,1507,0,JetSMART
+2026-12-18,Europa,ida,GRU,MAD,2027-03-28,3594,1,Tap Air Portugal
+2026-12-18,Europa,ida,GRU,LHR,2027-05-23,3609,1,Tap Air Portugal
+2026-12-18,Buenos Aires,ida,GRU,EZE,2027-02-28,1656,1,LATAM
+2026-12-18,Europa,ida,GIG,CDG,2027-09-26,4682,2,"Iberia, British Airways"
+2026-12-18,Europa,volta,OPO,GIG,2027-02-28,3728,2,"Air Europa, Gol"
+2026-12-18,Europa,ida,GRU,FCO,2027-10-24,2987,1,"LATAM, ITA"
+2026-12-18,Europa,volta,FRA,GRU,2027-01-31,5205,1,"Iberia, LATAM"
+2026-12-18,Europa,volta,MAD,GRU,2027-01-31,4577,1,"Air Europa, Turkish Airlines"
