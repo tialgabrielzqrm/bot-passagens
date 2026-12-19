@@ -13,8 +13,8 @@
  "ultimo_resumo": "2026-12-13",
  "ultima_rodada": {
   "data": "2026-12-19",
-  "coletados": 20,
-  "falhas": 66
+  "coletados": 2,
+  "falhas": 84
  },
- "alerta_saude": "2026-12-18"
+ "alerta_saude": "2026-12-19"
 }
