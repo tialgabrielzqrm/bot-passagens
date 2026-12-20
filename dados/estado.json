@@ -10,11 +10,11 @@
   "27|2026-11-26": "2026-11-26T01:15:24.471611+00:00"
  },
  "telegram_offset": 282197434,
- "ultimo_resumo": "2026-12-13",
+ "ultimo_resumo": "2026-12-20",
  "ultima_rodada": {
-  "data": "2026-12-19",
-  "coletados": 13,
-  "falhas": 73
+  "data": "2026-12-20",
+  "coletados": 5,
+  "falhas": 81
  },
- "alerta_saude": "2026-12-19"
+ "alerta_saude": "2026-12-20"
 }
