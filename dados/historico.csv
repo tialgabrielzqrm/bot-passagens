@@ -6063,3 +6063,5 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-20,Europa,ida,BSB,CDG,2027-09-14,5243,2,"LATAM, KLM"
 2026-12-20,Europa,volta,MAD,GIG,2027-08-17,3870,2,Tap Air Portugal
 2026-12-20,Flórida,volta,MIA,GRU,2027-04-13,2441,1,Aerolineas Argentinas
+2026-12-20,Florianópolis,ida,BSB,FLN,2027-01-03,1392,1,LATAM
+2026-12-20,Europa,volta,FRA,GIG,2027-06-08,3538,2,"Air France, Gol"
