@@ -6059,3 +6059,7 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-20,Europa,ida,GIG,OPO,2027-05-11,4526,2,"Gol, Air Europa"
 2026-12-20,Flórida,ida,GRU,TPA,2027-03-30,1934,1,COPA
 2026-12-20,Europa,volta,AMS,GRU,2027-06-22,3738,2,ITA
+2026-12-20,Europa,volta,MAD,BSB,2027-03-02,3092,1,"Iberia, LATAM"
+2026-12-20,Europa,ida,BSB,CDG,2027-09-14,5243,2,"LATAM, KLM"
+2026-12-20,Europa,volta,MAD,GIG,2027-08-17,3870,2,Tap Air Portugal
+2026-12-20,Flórida,volta,MIA,GRU,2027-04-13,2441,1,Aerolineas Argentinas

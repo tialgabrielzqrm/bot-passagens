@@ -1975,3 +1975,4 @@ data_consulta,grupo,origem,destino,data_ida,data_volta,estadia_dias,preco_brl,es
 2026-12-19,Europa,GIG,LHR,2027-03-01,2027-03-11,10,5538,1,Tap Air Portugal,4338
 2026-12-19,Europa,GRU,BCN,2027-08-30,2027-09-08,9,6541,1,Tap Air Portugal,4394
 2026-12-19,Flórida,GRU,MCO,2027-03-01,2027-03-10,9,3710,1,COPA,2387
+2026-12-20,Europa,BSB,CDG,2027-09-14,2027-09-21,7,7430,1,"LATAM, Air France",5243
