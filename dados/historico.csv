@@ -6069,3 +6069,6 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-22,Europa,volta,MAD,GIG,2027-06-10,3638,2,Tap Air Portugal
 2026-12-22,Europa,ida,GRU,OPO,2027-08-05,4273,1,Tap Air Portugal
 2026-12-22,Europa,volta,FCO,BSB,2027-09-16,4133,2,"KLM, Gol"
+2026-12-22,Europa,ida,GRU,FRA,2027-09-02,3575,1,"United, Lufthansa"
+2026-12-22,Europa,ida,BSB,LIS,2027-04-29,4688,2,"Gol, Air France"
+2026-12-22,Florianópolis,volta,FLN,BSB,2027-01-19,664,2,Gol
