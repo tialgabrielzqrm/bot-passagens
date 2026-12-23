@@ -6113,3 +6113,7 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-23,Europa,volta,MAD,BSB,2027-02-19,2364,1,LATAM
 2026-12-23,Europa,ida,GIG,MXP,2027-03-05,4277,1,Tap Air Portugal
 2026-12-23,Belo Horizonte (CNF/PLU),ida,BSB,CNF,2027-02-17,383,0,Gol
+2026-12-23,Rio (SDU/GIG) maio/2027,volta,SDU,BSB,2027-06-01,368,2,Gol
+2026-12-23,Rio (SDU/GIG) maio/2027,ida,BSB,GIG,2027-05-27,708,1,Gol
+2026-12-23,Europa,volta,FCO,BSB,2027-07-23,5722,2,"KLM, Gol"
+2026-12-23,Flórida,ida,GIG,MIA,2027-09-03,3502,1,BoA
