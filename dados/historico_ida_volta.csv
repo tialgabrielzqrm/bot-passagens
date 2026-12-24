@@ -1989,3 +1989,5 @@ data_consulta,grupo,origem,destino,data_ida,data_volta,estadia_dias,preco_brl,es
 2026-12-23,Flórida,GRU,MIA,2027-06-11,2027-06-18,7,4399,0,LATAM,3061
 2026-12-23,Flórida,BSB,MIA,2027-10-15,2027-10-22,7,3733,2,"Gol, Avianca",2217
 2026-12-23,Europa,GRU,OPO,2027-07-23,2027-08-01,9,7146,1,Iberia,4260
+2026-12-24,Europa,GRU,MAD,2027-08-21,2027-08-30,9,5314,1,Avianca,3650
+2026-12-24,Europa,GIG,LIS,2027-10-02,2027-10-10,8,5642,1,LATAM,3899

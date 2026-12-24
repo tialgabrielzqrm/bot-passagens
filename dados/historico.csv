@@ -6119,3 +6119,10 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-23,Flórida,ida,GIG,MIA,2027-09-03,3502,1,BoA
 2026-12-24,Europa,ida,GIG,OPO,2027-05-29,4507,2,"Gol, Air Europa"
 2026-12-24,Europa,volta,AMS,GIG,2027-11-13,4372,2,ITA
+2026-12-24,Europa,ida,GRU,BCN,2027-01-23,4428,1,Tap Air Portugal
+2026-12-24,Flórida,volta,MIA,BSB,2027-08-21,2482,1,LATAM
+2026-12-24,Europa,volta,FRA,GIG,2027-06-12,4501,2,"Air Europa, Gol"
+2026-12-24,Europa,ida,GRU,MAD,2027-08-21,3650,1,Avianca
+2026-12-24,Flórida,volta,FLL,BSB,2027-09-18,4151,2,"Avianca, COPA"
+2026-12-24,Florianópolis,volta,FLN,BSB,2027-04-29,231,1,LATAM
+2026-12-24,Europa,ida,GIG,LIS,2027-10-02,3899,0,Tap Air Portugal
