@@ -6117,3 +6117,5 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-23,Rio (SDU/GIG) maio/2027,ida,BSB,GIG,2027-05-27,708,1,Gol
 2026-12-23,Europa,volta,FCO,BSB,2027-07-23,5722,2,"KLM, Gol"
 2026-12-23,Flórida,ida,GIG,MIA,2027-09-03,3502,1,BoA
+2026-12-24,Europa,ida,GIG,OPO,2027-05-29,4507,2,"Gol, Air Europa"
+2026-12-24,Europa,volta,AMS,GIG,2027-11-13,4372,2,ITA
