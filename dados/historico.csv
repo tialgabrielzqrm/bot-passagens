@@ -6150,3 +6150,6 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-25,Flórida,volta,TPA,BSB,2027-04-04,2708,2,"United, COPA"
 2026-12-25,Europa,ida,BSB,LIS,2027-05-16,4139,2,"Gol, Air Europa"
 2026-12-25,Europa,ida,GIG,AMS,2027-07-11,4352,2,ITA
+2026-12-25,Flórida,volta,MIA,GRU,2027-03-07,2929,0,LATAM
+2026-12-25,Europa,volta,MXP,GRU,2027-04-18,2344,1,"Iberia, LATAM"
+2026-12-25,Europa,volta,MAD,GRU,2027-06-13,3745,1,Tap Air Portugal
