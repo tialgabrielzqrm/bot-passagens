@@ -6126,3 +6126,27 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-24,Flórida,volta,FLL,BSB,2027-09-18,4151,2,"Avianca, COPA"
 2026-12-24,Florianópolis,volta,FLN,BSB,2027-04-29,231,1,LATAM
 2026-12-24,Europa,ida,GIG,LIS,2027-10-02,3899,0,Tap Air Portugal
+2026-12-25,Europa,ida,GIG,FRA,2027-04-18,3989,2,"Gol, Air Europa"
+2026-12-25,Europa,volta,LIS,GIG,2027-02-21,2829,2,"Air Europa, Gol"
+2026-12-25,Europa,ida,BSB,BCN,2027-10-17,9655,3,"COPA, Condor"
+2026-12-25,Europa,volta,MXP,BSB,2027-02-21,3716,2,"Air France, Gol"
+2026-12-25,Flórida,ida,GIG,FLL,2027-03-07,4061,1,Avianca
+2026-12-25,Flórida,volta,MCO,GIG,2027-03-21,2089,1,COPA
+2026-12-25,Europa,volta,FCO,GIG,2027-06-13,4148,2,"Air Europa, Gol"
+2026-12-25,Europa,ida,GRU,FRA,2027-05-16,3926,1,Air Canada
+2026-12-25,Flórida,volta,MCO,BSB,2027-08-08,2426,2,"Avianca, Gol"
+2026-12-25,Bariloche,volta,BRC,GIG,2027-08-22,2124,1,JetSMART
+2026-12-25,Europa,ida,GIG,LIS,2027-10-17,3123,2,"LATAM, SWISS"
+2026-12-25,Europa,volta,AMS,GRU,2027-09-05,3497,1,United
+2026-12-25,Buenos Aires,volta,EZE,GIG,2027-02-07,2087,1,LATAM
+2026-12-25,Europa,ida,GIG,AMS,2027-06-13,4462,1,Tap Air Portugal
+2026-12-25,Bariloche,volta,BRC,GIG,2027-09-05,1935,1,JetSMART
+2026-12-25,Florianópolis,ida,BSB,FLN,2027-10-29,478,2,Gol
+2026-12-25,Florianópolis,volta,FLN,BSB,2027-08-20,276,1,Gol
+2026-12-25,Flórida,volta,TPA,GRU,2027-03-07,1835,1,COPA
+2026-12-25,Europa,volta,MAD,GIG,2027-10-17,4368,1,Tap Air Portugal
+2026-12-25,Europa,volta,BCN,GRU,2027-09-05,3403,1,United
+2026-12-25,Flórida,volta,MIA,BSB,2027-09-05,2457,1,LATAM
+2026-12-25,Flórida,volta,TPA,BSB,2027-04-04,2708,2,"United, COPA"
+2026-12-25,Europa,ida,BSB,LIS,2027-05-16,4139,2,"Gol, Air Europa"
+2026-12-25,Europa,ida,GIG,AMS,2027-07-11,4352,2,ITA
