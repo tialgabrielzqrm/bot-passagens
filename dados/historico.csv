@@ -6153,3 +6153,5 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-25,Flórida,volta,MIA,GRU,2027-03-07,2929,0,LATAM
 2026-12-25,Europa,volta,MXP,GRU,2027-04-18,2344,1,"Iberia, LATAM"
 2026-12-25,Europa,volta,MAD,GRU,2027-06-13,3745,1,Tap Air Portugal
+2026-12-26,Flórida,volta,TPA,GIG,2027-11-15,1618,2,"Avianca, Gol"
+2026-12-26,Flórida,ida,GRU,TPA,2027-10-04,1819,2,"Gol, Avianca"
