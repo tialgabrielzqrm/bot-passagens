@@ -5,11 +5,11 @@
   "Quando vale a pena transferir pontos Liv|2026-12-26": "2026-12-26T05:41:40.023399+00:00"
  },
  "telegram_offset": 282197434,
- "ultimo_resumo": "2026-12-20",
+ "ultimo_resumo": "2026-12-27",
  "ultima_rodada": {
-  "data": "2026-12-26",
-  "coletados": 6,
-  "falhas": 80
+  "data": "2026-12-27",
+  "coletados": 4,
+  "falhas": 82
  },
- "alerta_saude": "2026-12-26"
+ "alerta_saude": "2026-12-27"
 }

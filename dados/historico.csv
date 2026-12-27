@@ -6161,3 +6161,7 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-26,Europa,ida,GRU,OPO,2027-08-23,4409,2,Air Canada
 2026-12-26,Europa,volta,OPO,GIG,2027-06-28,4001,2,"Lufthansa, ITA"
 2026-12-26,Flórida,volta,TPA,GRU,2027-09-06,1759,2,"Avianca, Gol"
+2026-12-27,Europa,volta,AMS,GRU,2027-10-19,3496,1,United
+2026-12-27,Europa,volta,FCO,GIG,2027-09-07,3906,2,Tap Air Portugal
+2026-12-27,Europa,volta,LIS,GIG,2027-01-26,3188,2,LATAM
+2026-12-27,Flórida,volta,MCO,GIG,2027-11-02,1659,2,American
