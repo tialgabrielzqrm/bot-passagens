@@ -1998,3 +1998,5 @@ data_consulta,grupo,origem,destino,data_ida,data_volta,estadia_dias,preco_brl,es
 2026-12-25,Europa,GIG,AMS,2027-06-13,2027-06-20,7,6855,2,"ITA, Lufthansa",4462
 2026-12-25,Europa,BSB,LIS,2027-05-16,2027-05-25,9,5642,1,LATAM,4139
 2026-12-25,Europa,GIG,AMS,2027-07-11,2027-07-18,7,8304,2,Tap Air Portugal,4352
+2026-12-27,Europa,GRU,AMS,2027-08-24,2027-09-01,8,6805,1,Tap Air Portugal,4721
+2026-12-27,Europa,BSB,AMS,2027-05-18,2027-05-28,10,6949,1,LATAM,4474

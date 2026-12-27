@@ -6165,3 +6165,8 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-27,Europa,volta,FCO,GIG,2027-09-07,3906,2,Tap Air Portugal
 2026-12-27,Europa,volta,LIS,GIG,2027-01-26,3188,2,LATAM
 2026-12-27,Flórida,volta,MCO,GIG,2027-11-02,1659,2,American
+2026-12-27,Flórida,volta,MCO,BSB,2027-08-24,2225,2,"Avianca, Gol"
+2026-12-27,Europa,volta,CDG,BSB,2027-09-21,4954,2,"Lufthansa, Gol"
+2026-12-27,Europa,ida,GRU,AMS,2027-08-24,4721,1,Iberia
+2026-12-27,Europa,ida,BSB,AMS,2027-05-18,4474,2,"LATAM, Air Europa"
+2026-12-27,Europa,volta,FRA,BSB,2027-06-29,5681,2,"Lufthansa, Tap Air Portugal"
