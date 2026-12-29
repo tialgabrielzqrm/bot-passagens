@@ -7,9 +7,9 @@
  "telegram_offset": 282197434,
  "ultimo_resumo": "2026-12-27",
  "ultima_rodada": {
-  "data": "2026-12-28",
-  "coletados": 2,
-  "falhas": 84
+  "data": "2026-12-29",
+  "coletados": 0,
+  "falhas": 86
  },
- "alerta_saude": "2026-12-28"
+ "alerta_saude": "2026-12-29"
 }
