@@ -6172,3 +6172,4 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-27,Europa,volta,FRA,BSB,2027-06-29,5681,2,"Lufthansa, Tap Air Portugal"
 2026-12-28,Flórida,ida,BSB,MCO,2027-11-03,3275,2,"Gol, United"
 2026-12-28,Europa,volta,MXP,GRU,2027-03-10,1993,1,Iberia
+2026-12-29,Europa,ida,BSB,LIS,2027-11-04,4602,2,"Gol, KLM"
