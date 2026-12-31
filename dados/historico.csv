@@ -6175,3 +6175,17 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-29,Europa,ida,BSB,LIS,2027-11-04,4602,2,"Gol, KLM"
 2026-12-30,Europa,ida,GIG,CDG,2027-08-13,5317,1,British Airways
 2026-12-30,Florianópolis,volta,FLN,BSB,2027-03-10,500,1,Gol
+2026-12-31,Europa,volta,LHR,GIG,2027-10-23,4447,2,Tap Air Portugal
+2026-12-31,Europa,ida,GIG,MXP,2027-08-14,4860,2,"Gol, Air Europa"
+2026-12-31,Bariloche,ida,GRU,BRC,2027-02-27,3192,1,"LATAM, Aerolineas Argentinas"
+2026-12-31,Europa,volta,FRA,GRU,2027-06-19,4051,1,"Lufthansa, Tap Air Portugal"
+2026-12-31,Flórida,ida,GRU,MCO,2027-02-27,1677,1,COPA
+2026-12-31,Europa,ida,GIG,MXP,2027-09-11,5178,2,"LATAM, Iberia"
+2026-12-31,Buenos Aires,volta,EZE,GRU,2027-04-24,1921,1,"Aerolineas Argentinas, LATAM"
+2026-12-31,Europa,volta,FRA,BSB,2027-03-13,3197,1,LATAM
+2026-12-31,Europa,ida,GRU,LIS,2027-05-08,4121,1,"LATAM, Tap Air Portugal"
+2026-12-31,Europa,volta,OPO,GIG,2027-11-06,4492,2,"Turkish Airlines, Gol"
+2026-12-31,Flórida,ida,BSB,FLL,2027-05-08,5074,2,"LATAM, Delta"
+2026-12-31,Flórida,volta,FLL,BSB,2027-04-24,3599,2,"United, Gol"
+2026-12-31,Europa,volta,AMS,GIG,2027-08-14,4456,1,Tap Air Portugal
+2026-12-31,Europa,ida,GIG,BCN,2027-07-31,3691,1,Tap Air Portugal
