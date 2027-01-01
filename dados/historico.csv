@@ -6189,3 +6189,4 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2026-12-31,Flórida,volta,FLL,BSB,2027-04-24,3599,2,"United, Gol"
 2026-12-31,Europa,volta,AMS,GIG,2027-08-14,4456,1,Tap Air Portugal
 2026-12-31,Europa,ida,GIG,BCN,2027-07-31,3691,1,Tap Air Portugal
+2026-12-31,Flórida,volta,MCO,BSB,2027-10-09,2359,1,LATAM
