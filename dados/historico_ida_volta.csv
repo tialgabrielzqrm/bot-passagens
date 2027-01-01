@@ -2005,3 +2005,4 @@ data_consulta,grupo,origem,destino,data_ida,data_volta,estadia_dias,preco_brl,es
 2026-12-31,Flórida,GRU,MCO,2027-02-27,2027-03-06,7,3222,1,Avianca,1677
 2026-12-31,Europa,GRU,LIS,2027-05-08,2027-05-16,8,5615,1,"LATAM, Iberia",4121
 2026-12-31,Flórida,BSB,FLL,2027-05-08,2027-05-17,9,10011,2,"LATAM, Delta",5074
+2027-01-01,Europa,GIG,CDG,2027-07-18,2027-07-26,8,8571,2,"LATAM, British Airways",4640
