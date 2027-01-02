@@ -6198,3 +6198,5 @@ data_consulta,grupo,sentido,origem,destino,data_voo,preco_brl,escalas,companhias
 2027-01-01,Europa,ida,BSB,CDG,2027-02-28,5157,2,"Gol, KLM"
 2027-01-01,Flórida,volta,MCO,GRU,2027-04-11,2397,0,LATAM
 2027-01-01,Europa,volta,OPO,GRU,2027-09-26,3943,1,"Tap Air Portugal, SWISS"
+2027-01-02,Europa,volta,OPO,BSB,2027-08-16,4941,1,"Tap Air Portugal, Gol"
+2027-01-02,Flórida,ida,BSB,MCO,2027-03-29,3023,2,"Gol, United"
